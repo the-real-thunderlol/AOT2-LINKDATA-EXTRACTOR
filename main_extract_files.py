@@ -2,7 +2,6 @@ import struct
 import os
 import csv
 FILE = "LINKDATA_A.BIN"
-#FILE = "LINKDATA_PATCH_EDEN_000.BIN"
 OUTPUT = "output/"
 
 TOC_OUT = "toc.csv"
